@@ -10,3 +10,11 @@ void bubble_sort(int a[], int n) {
     }
 }//Сортировочка
 //Пузырьковая функция тип
+int main(void) {
+    int a[] = {4, 2};
+    int n = sizeof(a) / sizeof(a[0]);
+
+    bubble_sort(a, n);
+
+    return 0;
+}
